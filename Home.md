@@ -1,5 +1,3 @@
-Welcome to the web-app-hexclan wiki!
-
 This wiki is used to describe the architecture of the hexclan web app. Particular attention is paid to the security features.
 
 - [Architecture](https://github.com/EHB-TI/web-app-hexclan/wiki/Architecture)
