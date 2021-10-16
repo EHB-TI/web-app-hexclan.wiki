@@ -2,7 +2,9 @@
 
 The web app (codename 'hexclan') architecture will follow the model of a segregated back-end and front-end. 
 
-For maximum flexibility, the app is architectured as a [multitenancy](https://docs.google.com/presentation/d/1uw7CnvVn1RNS6t2Ws6Wr4eewWqSuv5lb9ox39LX1V_s/edit?usp=sharing). In essence, this allows each user of the app to have its data being stored in a separate database. In this way, it will be possible to use hexclan for events organised within the ehb but other schools/associations would also be able to use it. Instead of having a user being able to create any number of events, the app will enable any number of users (aka tenants) to create any number of events. 
+For maximum flexibility, the app is architectured as a [multitenancy](https://docs.google.com/presentation/d/1uw7CnvVn1RNS6t2Ws6Wr4eewWqSuv5lb9ox39LX1V_s/edit?usp=sharing). In essence, this allows each user of the app to have its data being stored in a separate database. In this way, it will be possible to use hexclan for events organised within the ehb but other schools/associations would also be able to use it. Instead of having a user being able to create any number of events, the app will enable any number of users (aka tenants) to create any number of events.
+
+Using multitenancy model with split databases increases flexibility, but also extends the attack surface. Remediations are described below.
 
 End-users are split up in three groups: 
 - Admins on the central application. Will be in charge of administering tenants.
