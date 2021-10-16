@@ -9,7 +9,7 @@ Using a multitenancy model with split databases increases flexibility, but also 
 End-users are split up in three groups: 
 - Admins on the central application. Will be in charge of administering tenants.
 - One admin on the tenant application. Will have a complete overview on entities linked to that tenant. Will be able to perform CRUD operations on unprivileged end-users, events, lists, categories, items and transactions.
-- Unprivileged end-users on the tenant application. They will be able to perform CRUD operations on transactions. These end-users take the role of sellers and show the QR code of the transaction to buyers. Under front-end solution 1, buyers are not end-users of hexclan and are outside the domain scope.
+- Unprivileged end-users on the tenant application. They will be able to perform CRUD operations on transactions. These end-users take the role of sellers and show the QR code of the transaction to buyers. Buyers are not end-users of hexclan and are outside the domain scope.
 
 For more details on the entities, please refer to the [class diagram](https://drive.google.com/file/d/1Fr3ZVQVh-uXGzs7_ZzJ7FTrkzya6pmpT/view?usp=sharing). Can be opened on <https://www.diagrams.net/> without login.
 
