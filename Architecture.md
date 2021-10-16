@@ -20,6 +20,6 @@ The back-end is powered by a Laravel REST API. The API exposes endpoints which a
 # Front-end
 
 At this stage of the project, the front-end solution is yet to be determined. The team is assessing following options:
-1. The best solution for the use-case is to develop an android app. This would enable unprivileged end-users to display the QR codes on their device screen, rather than working with fixed selling points.
-2. Another solution would be to consume the API in a Vue app. This app could be a SPA, but this is not a requirement. The app will have to transmit the incoming data to its rendering/templating engine. This app would be run on fixed selling points.
+1. The best solution for the use-case is to develop an android app. This would enable unprivileged end-users to display the QR codes on their device screen easily.
+2. Another solution would be to consume the API in a mobile-friendly Vue app. This app could be a SPA, but this is not a requirement. The app will have to transmit the incoming data to its rendering/templating engine. The app would be run on a mobile web browser.
 3. As a back-up option and given time constraints, the team considers to resort to the built-in Laravel templating engine, Blade, to generate the necessary views.
