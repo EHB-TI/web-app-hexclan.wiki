@@ -1,5 +1,3 @@
-
-
 | Tech stack | Threat | Mitigation |
 | --- | --- | --- | 
 | test | test1 | test 2 |
