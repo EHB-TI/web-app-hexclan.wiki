@@ -16,3 +16,10 @@ For more details on the entities, please refer to the [class diagram](https://dr
 # Back-end
 
 The back-end is powered by a Laravel REST API. The API exposes endpoints which are consumable by the front-end. The precise data format of the API responses is yet to be determined. Most of the endpoints will be classic CRUD endpoints, with the exception of the transaction entity which will also generate a unique QR code server-side.
+
+# Front-end
+
+At this stage of the project, the front-end solution is yet to be determined. The team is assessing following options:
+- The best solution for the use-case is to develop an android app. This would enable unprivileged end-users to display the QR codes on their device screen, rather than working with kiosks.
+- Another solution would be to consume the API in the Vue app. This app could be a SPA, but this is not a requirement. The app will have to transmit the incoming data its rendering/templating engine.
+- As a back-up option, the team considers to resort to the built-in Laravel templating engine, Blade, to generate the necessary views.
