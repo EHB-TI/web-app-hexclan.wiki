@@ -37,10 +37,16 @@ This table contains an overview of potential threats and mitigation strategies. 
 
 # A07 - Identification and authentication failures
 ## Back-end
-- Cf. 
+- Cf. [A01](https://github.com/EHB-TI/web-app-hexclan/wiki/Threat-model#back-end)
 
 # A08 - Software and data integrity failures
+## Back-end
+- Set-up a secure deployment pipeline.
 
 # A09 - Security logging and monitoring failures
+## Back-end
+- Login attempts to be logged via built-in [Monolog](https://laravel.com/docs/8.x/logging#introduction).
 
 # A10 - Server side request forgery
+## Back-end
+- Optional: URL destination to be enforced with a positive allow list.
