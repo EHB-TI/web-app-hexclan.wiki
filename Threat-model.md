@@ -10,12 +10,14 @@ This table contains an overview of potential threats and mitigation strategies. 
 
 # A02 - Cryptographic failures
 ## Back-end
+- REST API to be exposed over HTTPS with a TLS certificate. Compatibility to be examined given stateless nature of REST API.
 - All sensitive information to be saved in encrypted form in the database. For password storage, hash algorithms supported by Laravel (bcrypt) should be used.
 - All sensitive data to be encrypted at rest. Configure MySQL dbs which are unencrypted by default. Specific configuration of db servers TBD following deployment approach.
 
 # A03 - Injection
 ## Back-end
 - [Laravel Eloquent](https://laravel.com/docs/8.x/eloquent)'s query builder to act as security against SQL injection attacks.
+- CSRF protection to be provided by Laravel Sanctum API.
 
 ## Front-end
 - User-supplied data to be validated and sanitized by Android app before submission.
