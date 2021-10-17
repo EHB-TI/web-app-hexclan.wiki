@@ -7,7 +7,7 @@ For maximum flexibility, the app is architectured as a [multitenancy](https://do
 Using a multitenancy model with split databases increases flexibility, but also extends the attack surface. Remediations are described in the [threat model](https://github.com/EHB-TI/web-app-hexclan/wiki/Threat-model).
 
 End-users are split up in three groups: 
-- Admins on the central application. Will be in charge of administering tenants.
+- Admins on the central application ("super-admins"). Will be in charge of administering tenants.
 - One admin on the tenant application. Will have a complete overview on entities linked to that tenant. Will be able to perform CRUD operations on unprivileged end-users, events, lists, categories, items and transactions.
 - Unprivileged end-users on the tenant application. They will be able to perform CRUD operations on transactions. These end-users take the role of sellers and show the QR code of the transaction to buyers. Buyers are not end-users of hexclan and are outside the domain scope.
 
