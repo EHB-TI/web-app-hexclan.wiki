@@ -1,4 +1,4 @@
-This table contains an overview of potential threats and mitigation strategies. This list is inspired by the OWASP Top 10 2021.
+An overview of potential threats and mitigation strategies. This list is inspired by the [OWASP Top 10 - 2021](https://owasp.org/Top10/).
 
 # A01 - Broken access control
 ## Back-end
