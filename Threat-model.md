@@ -1,17 +1,37 @@
 This table contains an overview of potential threats and mitigation strategies. This list is inspired by the OWASP Top 10 2021.
 
-# A01 - Broken Access Control
+# A01 - Broken access control
 ## Back-end
 - [Laravel Sanctum](https://laravel.com/docs/8.x/sanctum) as authentication system via API tokens. TBD if stateless authentication is sufficient or if stateful (cookies) layer needs to be added.
 - Only tenant admin is allowed to modify entities, unprivileged users are only able to generate transactions (principle of least privilege). 
-- Rate limit API endpoints 
+- API endpoints subject to rate limits. 
 - CORS configuration to prevent access from unauthorized/untrusted origins.
-
-## Front-end
+- Login details to infrastructure to be stored in .env files only. No hardcoding of credentials.
 
 # A02 - Cryptographic failures
 ## Back-end
-- Save all sensitive information in encrypted form in the database. For passwords, use hash algorithms supported by Laravel (bcrypt).
-- Encrypt all sensitive data at rest. TBD following deployment approach.
+- All sensitive information is saved in encrypted form in the database. For password storage, hash algorithms supported by Laravel (bcrypt) are used.
+- All sensitive data is encrypted at rest. Configure MySQL dbs. Specific configuration of db servers TBD following deployment approach.
 
-# A03 - 
+# A03 - Injection
+## Back-end
+- [Laravel Eloquent](https://laravel.com/docs/8.x/eloquent)'s query builder acts as security against SQL injection attacks.
+
+## Front-end
+- User-supplied data is validated and sanitized by Android app before submission.
+
+# A04 - Insecure design
+## Back-end
+- Multitenancy architecture segregates data from tenants and acts as "natural" protection against unauthorized information disclosure. 
+
+# A05 - Security misconfiguration
+
+# A06 - Vulnerable and outdated components
+
+# A07 - Identification and authentication failures
+
+# A08 - Software and data integrity failures
+
+# A09 - Security logging and monitoring failures
+
+# A10 - Server side request forgery
