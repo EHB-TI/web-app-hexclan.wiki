@@ -8,7 +8,7 @@ We have used a Security Development Lifecycle (SDL) approach called STRIDE to fi
 * Elevation of Privilege: An unprivileged user gains privileged access and thereby has sufficient access to compromise or destroy the entire system. Elevation of privilege threats include those situations in which an attacker has effectively penetrated all system defenses and become part of the trusted system itself, a dangerous situation indeed
 
 Having understood this approach, we have created 5 data flow diagrams that cover several processes, going from logging in, CRUD of tenants or events, to the physical scan of the QR code with the bank app of the guest. 
-Each data flows causes several security threats. You can find the Threat Model, (Data Flow Diagrams and Analysis), attached.
+Each data flows causes several security threats. You can find the Threat Model, (Data Flow Diagrams and Analysis) in the GitHub folder web-app-hexclan/threatmodel/.
 
 Next step is to analyze every threat to see if we accept or mitigate the risk.
 
