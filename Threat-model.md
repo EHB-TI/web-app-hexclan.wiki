@@ -1,4 +1,4 @@
-# A00 - Threat model based on data flows
+# Threat model based on data flows
 We have used a Security Development Lifecycle (SDL) approach called STRIDE to find security threats. The idea is that software comes under a predictable set of threats, which can be found using these 6 categories (source: [Microsoft Threat Modeling](https://docs.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats)): 
 * Spoofing: Involves illegally accessing and then using another user's authentication information, such as username and password
 * Tampering: Involves the malicious modification of data. Examples include unauthorized changes made to persistent data, such as that held in a database, and the alteration of data as it flows between two computers over an open network, such as the Internet
@@ -12,7 +12,7 @@ Each data flows causes several security threats. You can find the Threat Model, 
 
 Next step is to analyze every threat to see if we accept or mitigate the risk.
 
-An overview of potential threats and mitigation strategies. This list is inspired by the [OWASP Top 10 - 2021](https://owasp.org/Top10/).
+An overview of potential threats and mitigation strategies is listed hereunder. This list is inspired by the [OWASP Top 10 - 2021](https://owasp.org/Top10/).
 
 # A01 - Broken access control
 ## Back-end
