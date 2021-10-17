@@ -8,3 +8,10 @@ This table contains an overview of potential threats and mitigation strategies. 
 - CORS configuration to prevent access from unauthorized/untrusted origins.
 
 ## Front-end
+
+# A02 - Cryptographic failures
+## Back-end
+- Save all sensitive information in encrypted form in the database. For passwords, use hash algorithms supported by Laravel (bcrypt).
+- Encrypt all sensitive data at rest. TBD following deployment approach.
+
+# A03 - 
