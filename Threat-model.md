@@ -27,12 +27,17 @@ This table contains an overview of potential threats and mitigation strategies. 
 # A05 - Security misconfiguration
 ## Back-end
 - All dependencies to be kept up date.
+- Debug and dev dependencies ([laravel-debugbar](https://github.com/barryvdh/laravel-debugbar),...) to be excluded from production environment.
 - Team should review need to import packages which could potentially increase attack surface. 
 - Optional: include [Snyk](https://snyk.io/) to scan js packages.
 
 # A06 - Vulnerable and outdated components
+## Back-end
+- Optional: transfer core pieces functionality from packages to codebase to avoid unmaintained components. 
 
 # A07 - Identification and authentication failures
+## Back-end
+- Cf. 
 
 # A08 - Software and data integrity failures
 
