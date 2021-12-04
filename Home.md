@@ -2,4 +2,4 @@ This wiki is used to describe the architecture of the hexclan web app. Particula
 
 - [Architecture](https://github.com/EHB-TI/web-app-hexclan/wiki/Architecture)
 - [Threat model](https://github.com/EHB-TI/web-app-hexclan/wiki/Threat-model)
-- [Usage] (https://github.com/EHB-TI/web-app-hexclan/wiki/Usage)
+- [Usage](https://github.com/EHB-TI/web-app-hexclan/wiki/Usage)
