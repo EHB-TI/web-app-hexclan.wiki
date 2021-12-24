@@ -16,7 +16,7 @@ An overview of potential threats and mitigation strategies is listed hereunder. 
 
 # A01 - Broken access control
 ## Back-end
-- [Laravel Sanctum](https://laravel.com/docs/8.x/sanctum) as authentication system via API tokens. TBD if stateless authentication is sufficient or if stateful (cookies) layer needs to be added.
+- [Laravel Sanctum](https://laravel.com/docs/8.x/sanctum) as authentication system via API tokens. Stateless authentication. **Status:** implemented
 - Only tenant admin is allowed to modify entities, unprivileged users are only able to generate transactions (principle of least privilege). 
 - API endpoints to be subject to rate limits. 
 - CORS configuration to prevent access from unauthorized/untrusted origins.
